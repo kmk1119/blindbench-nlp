@@ -1,0 +1,9 @@
+# Derived from actual conda env export --from-history.
+# Removed local prefix and unused python-crfsuite; pinned tested sklearn.
+# Corrected channel to conda-forge used to install the training packages.
+name: blindbench-v34
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - scikit-learn=1.7.2

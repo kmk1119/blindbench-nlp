@@ -1,0 +1,23 @@
+# 허용 목록 방식: 기본은 모두 제외하고, 공개할 것만 아래에서 다시 포함합니다.
+/*
+
+!/.gitignore
+!/README.md
+
+# 최종 모델 (단독 실행 가능)
+!/models/
+/models/*
+!/models/v59/
+
+# 검증·진단 도구와 직접 만든 검사셋
+!/work/
+/work/robust/
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
+
+# 제외한 것 (참고용):
+# - data/, scripts/, *.pdf, ANNOTATION_POLICY_ko.md, README_Students_ko.md : 수업 배포 자료 (재배포 허락 전)
+# - runs/, submissions/, 옛 모델 버전 : 생성물·대용량
+# - reports/, CLAUDE*.md, GEMINI.md, CLAUDE_HANDOFF/ : 작업 메모 (Public 제출 기록 포함)
